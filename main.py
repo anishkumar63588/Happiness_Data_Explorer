@@ -13,3 +13,18 @@ option_y = st.selectbox("Select the data for Y-axis",
 
 # Load the dataframe
 data_df = pd.read_csv("happy.csv")
+
+colums_map = {
+    "GDP": "gdp",
+    "Happiness": "happiness",
+    "Generosity": "generosity"
+}
+
+x_array = data_df[colums_map[option_x]]
+y_array = data_df[colums_map[option_y]]
+
+st.subheader(f"{option_x} and {option_y}")
+
+figure1 = px.scatter(x=x_array, y=y_array,
+                     labels={"x": option_x, "y": option_y})
+st.plotly_chart(figure1)
