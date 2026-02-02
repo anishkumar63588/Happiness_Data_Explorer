@@ -14,14 +14,14 @@ option_y = st.selectbox("Select the data for Y-axis",
 # Load the dataframe
 data_df = pd.read_csv("happy.csv")
 
-colums_map = {
+columns_map = {
     "GDP": "gdp",
     "Happiness": "happiness",
     "Generosity": "generosity"
 }
 
-x_array = data_df[colums_map[option_x]]
-y_array = data_df[colums_map[option_y]]
+x_array = data_df[columns_map[option_x]]
+y_array = data_df[columns_map[option_y]]
 
 st.subheader(f"{option_x} and {option_y}")
 
