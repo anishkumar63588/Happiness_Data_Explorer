@@ -1,6 +1,6 @@
-# In Search for Happiness (Streamlit App)
+# Happiness Data Explorer (Streamlit App)
 
-A simple interactive **Streamlit** web app that lets you explore the relationship between **GDP**, **Happiness**, and **Generosity** using a **scatter plot**. You can choose what to show on the X-axis and Y-axis, and the chart updates instantly.
+This project visualizes the relationship between economic and social factors and their impact on happiness levels using interactive data analysis.
 
 ## Features
 - Dropdowns to select X-axis and Y-axis variables (GDP / Happiness / Generosity)
